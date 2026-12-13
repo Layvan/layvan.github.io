@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pathwalker: your steps, a storybook journey</title>
+<meta name="description" content="Your everyday steps walk a pixel traveler through 21 storybook journeys and home to a cozy cottage. Free on Google Play. No account, no ads, no data.">
+<meta name="theme-color" content="#0f231b">
+<link rel="icon" href="media/favicon.png">
+<link rel="apple-touch-icon" href="media/icon-192.png">
+<meta property="og:title" content="Pathwalker: your steps, a storybook journey">
+<meta property="og:description" content="Your everyday steps walk a pixel traveler through 21 storybook journeys and home to a cozy cottage. Free on Google Play. No account, no ads, no data.">
+<meta property="og:image" content="media/og-image.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand pixel" href="index.html"><img src="media/icon-192.png" alt="">Pathwalker</a>
+    <nav>
+      <a href="index.html#journeys">Journeys</a>
+      <a href="watch-face.html">Watch face</a>
+      <a href="press.html">Press</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn small" href="https://play.google.com/store/apps/details?id=com.pathwalker.app">Get it free</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <div>
+      <h1>Your steps,<br>a storybook journey</h1>
+      <p class="lede">Every step you take walks your little pixel traveler down the Yellow Brick Road, through Wonderland, along the Silk Road and more. Then you both come home to a cozy cottage that grows with every mile.</p>
+      <p><a class="btn" href="https://play.google.com/store/apps/details?id=com.pathwalker.app">Free on Google Play</a></p>
+      <div class="promises">No account · No ads · No data</div>
+      <div class="platforms">For Android phones and Wear OS watches</div>
+    </div>
+    <div style="display:flex;flex-direction:column;align-items:center">
+      <div class="trail-window"><canvas id="trail" width="225" height="225" aria-label="A pixel traveler walking a forest trail"></canvas></div>
+      <div class="biomes">
+        <button type="button" data-biome="forest" aria-pressed="true">Forest</button>
+        <button type="button" data-biome="dusk" aria-pressed="false">Dusk</button>
+        <button type="button" data-biome="snow" aria-pressed="false">Snow</button>
+        <button type="button" data-biome="desert" aria-pressed="false">Desert</button>
+      </div>
+      <div class="picker">
+        <button type="button" data-walker="rowan-wayfarer" aria-pressed="true" title="Rowan"><img src="media/walkers/rowan-wayfarer-still.png" alt="Rowan"></button>
+        <button type="button" data-walker="isolde-wonderland-finished" aria-pressed="false" title="Isolde"><img src="media/walkers/isolde-wonderland-finished-still.png" alt="Isolde"></button>
+        <button type="button" data-walker="kofi-inca-finished" aria-pressed="false" title="Kofi"><img src="media/walkers/kofi-inca-finished-still.png" alt="Kofi"></button>
+        <button type="button" data-walker="mei-dented-helm" aria-pressed="false" title="Mei"><img src="media/walkers/mei-dented-helm-still.png" alt="Mei"></button>
+        <button type="button" data-walker="wren-meadowlark" aria-pressed="false" title="Wren"><img src="media/walkers/wren-meadowlark-still.png" alt="Wren"></button>
+        <button type="button" data-walker="tobias-emberknight-finished" aria-pressed="false" title="Tobias"><img src="media/walkers/tobias-emberknight-finished-still.png" alt="Tobias"></button>
+        <button type="button" data-walker="nadia-silkroad-finished" aria-pressed="false" title="Nadia"><img src="media/walkers/nadia-silkroad-finished-still.png" alt="Nadia"></button>
+        <button type="button" data-walker="magnus-carpathian-finished" aria-pressed="false" title="Magnus"><img src="media/walkers/magnus-carpathian-finished-still.png" alt="Magnus"></button>
+        <button type="button" data-walker="sienna-nautilus-finished" aria-pressed="false" title="Sienna"><img src="media/walkers/sienna-nautilus-finished-still.png" alt="Sienna"></button>
+        <button type="button" data-walker="anselm-ferryman" aria-pressed="false" title="Anselm"><img src="media/walkers/anselm-ferryman-still.png" alt="Anselm"></button>
+        <button type="button" data-walker="agnes-hearthknit" aria-pressed="false" title="Agnes"><img src="media/walkers/agnes-hearthknit-still.png" alt="Agnes"></button>
+        <button type="button" data-walker="osric-roadwarden" aria-pressed="false" title="Osric"><img src="media/walkers/osric-roadwarden-still.png" alt="Osric"></button>
+      </div>
+      <div class="hint">Pick a traveler and a trail</div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="card">
+          <div class="frame"><video src="media/trail-loop.mp4" autoplay muted loop playsinline></video></div>
+          <h3 style="margin-top:16px">1. Just walk</h3>
+          <p>Your steps count all day, even with the app closed. Out on purpose? Pick Walk, Hike or Run. No streaks to break: rest days never cost you progress.</p>
+        </div>
+        <div class="card">
+          <div class="frame"><img src="media/map-alice-wonderland.webp" alt="The painted map of Wonderland" style="image-rendering:auto"></div>
+          <h3 style="margin-top:16px">2. Go somewhere</h3>
+          <p>Every mile moves your traveler along a hand-painted map, past painted stops and little stories with choices to make.</p>
+        </div>
+        <div class="card">
+          <div class="frame"><video src="media/cottage-loop.mp4" autoplay muted loop playsinline></video></div>
+          <h3 style="margin-top:16px">3. Come home</h3>
+          <p>About every half mile something turns up on the road. Spend the gold on your cottage, your garden and your pets.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div style="display:flex;justify-content:center">
+        <div class="phone">
+          <video id="trailer" src="media/pathwalker-trailer.mp4" poster="media/trailer-poster.jpg" muted loop playsinline controls preload="metadata"></video>
+        </div>
+      </div>
+      <div>
+        <h2>Watch the trailer</h2>
+        <p class="lede">Thirty seconds of what two years of evenings turned into.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="journeys">
+    <div class="wrap">
+      <h2>21 journeys on four shelves</h2>
+      <p class="lede" style="margin-bottom:26px">Each one has a hand-painted map, painted checkpoints and an optional story.</p>
+      <div class="shelves">
+        <div class="shelf card"><img src="media/map-alice-wonderland.webp" alt="Wonderland map"><span class="tag">FANTASY &amp; CLASSICS</span><p>Wonderland &amp; the Looking-Glass, the Yellow Brick Road, King Arthur, Dracula, Dante, Twenty Thousand Leagues and more</p></div>
+        <div class="shelf card"><img src="media/map-wildspire-league-circuit.webp" alt="Wildspire map"><span class="tag">VIDEO-GAME ADVENTURES</span><p>Three original pixel-quest worlds: the Wildspire Summit Circuit, the Four Crystals and the First Ember</p></div>
+        <div class="shelf card"><img src="media/map-the-silk-road.webp" alt="Silk Road map"><span class="tag">HISTORICAL</span><p>The Silk Road, Hadrian's Wall, the Nakasendō and the Oregon Trail</p></div>
+        <div class="shelf card"><img src="media/map-footsteps-of-paul.webp" alt="Footsteps of Paul map"><span class="tag">SPIRITUAL</span><p>The Footsteps of Paul, the Camino de Santiago, the Royal Inca Road and the Way of Moses</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cottage">
+    <div class="wrap split">
+      <div class="frame"><video src="media/yard-loop.mp4" autoplay muted loop playsinline></video></div>
+      <div>
+        <h2>A cottage that grows with you</h2>
+        <p class="lede">When the walking's done, your traveler heads home too.</p>
+        <ul class="cozy">
+          <li>Cook by the fire, bake in the stone oven, brew tea</li>
+          <li>A cat and a dog who are always glad to see you</li>
+          <li>A four-bed garden, bees, and a yard to decorate</li>
+          <li>Travelers who drop by, and a postbox full of letters from the road</li>
+          <li>16 travelers to walk as, with outfits you earn along the way</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="shots" aria-label="Screenshots">
+        <img src="media/01-storybook-journey.webp" alt="A journey map">
+        <img src="media/02-twenty-one-journeys.webp" alt="The four shelves of journeys">
+        <img src="media/03-no-account-no-data.webp" alt="No account, no data, no paying">
+        <img src="media/04-painted-stops.webp" alt="A painted stop">
+        <img src="media/05-cozy-cottage.webp" alt="The cottage">
+        <img src="media/06-letters.webp" alt="Letters from the road">
+        <img src="media/07-travelers.webp" alt="The travelers">
+        <img src="media/08-walk-hike-run.webp" alt="Walk, hike or run">
+      </div>
+    </div>
+  </section>
+
+  <section id="watch">
+    <div class="wrap split">
+      <div>
+        <h2>On your wrist</h2>
+        <p class="lede">A Wear OS watch app and tile show your traveler on the road and the miles to the next stop.</p>
+        <p class="lede">The Pathwalker Trail watch face <span class="soon">in testing</span>: hit your daily goal and your traveler rests somewhere cozy until midnight, at a new spot every day.</p>
+        <p><a class="btn" href="watch-face.html">Become a watch face tester</a></p>
+      </div>
+      <div class="frame"><img src="media/rest-spots.webp" alt="Fourteen cozy rest spots on the watch face" style="image-rendering:auto"></div>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="wrap">
+      <div class="privacy">
+        <div class="big">No account. No ads. No data.</div>
+        <p>Pathwalker runs on your phone and never sends your walks to us or to anyone else. There's nothing to sign up for and nothing to buy: every journey is included. Your progress backs up with Google backup, and you can save it to a file anytime.</p>
+        <p><a href="https://layvan.github.io/pathwalker-privacy/">Read the privacy policy</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap" style="max-width:820px">
+      <h2>Questions</h2>
+      <details><summary>Is it really free?</summary><p>Yes. There are no ads, no purchases and no subscription, and every journey is included.</p></details>
+      <details><summary>Is there an iPhone version?</summary><p>Not yet. Pathwalker is on Android phones and Wear OS watches for now.</p></details>
+      <details><summary>Does it track my location?</summary><p>Only while you record a walk, hike or run, to measure the distance. Location never leaves your phone, and everyday step counting doesn't use it at all.</p></details>
+      <details><summary>Where do my steps come from?</summary><p>Your phone's own step counter, or Health Connect if you use a fitness tracker or watch. Steps count all day, even with the app closed.</p></details>
+      <details><summary>What if I skip a day?</summary><p>Nothing bad happens. There are no streaks to break, and rest days never cost you progress.</p></details>
+      <details><summary>Does it work with my watch?</summary><p>On Wear OS watches (Pixel Watch, Galaxy Watch 4 and newer, and others) there's a watch app, a tile and complications. The Trail watch face is in testing: <a href="watch-face.html">you can join</a>.</p></details>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap story">
+      <h2>A two-year passion project</h2>
+      <p>I've been building Pathwalker for two years, for anyone who would rather walk somewhere wonderful than just count steps. Thank you for walking with me.</p>
+      <p class="sig">Layvan</p>
+    </div>
+  </section>
+
+  <div class="cta">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.pathwalker.app">Free on Google Play</a>
+  </div>
+<script src="trail.js"></script>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Layvan · Pathwalker, made by one person for walkers</span>
+    <span><a href="https://layvan.github.io/pathwalker-privacy/">Privacy</a> · <a href="contact.html">Contact</a> · <a href="press.html">Press</a></span>
+    <span style="width:100%">Pathwalker is a walking game for fun and motivation, not a medical device.</span>
+  </div>
+</footer>
+</body>
+</html>
