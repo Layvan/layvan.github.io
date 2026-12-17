@@ -15,7 +15,7 @@
   let biome = 'forest', walker = WALKERS[0];
   const layers = (b) => ['sky', 'far', 'back', 'ground', 'front'].map((l) => img(`media/scene/${b}_${l}.png`));
   WALKERS.forEach((w) => img(`media/walkers/${w}.png`));
-  ['forest', 'dusk', 'snow', 'desert'].forEach(layers);
+  ['forest', 'dusk', 'snow', 'desert', 'meadow'].forEach(layers);
 
   const trailY = (x) => Math.round(161 + 2.5 * Math.sin(x * 0.045 + 0.4));
   function strip(im, offset) {
@@ -35,7 +35,7 @@
     if (sky.complete) ctx.drawImage(sky, 0, 0);
     strip(far, walked * 0.15);
     strip(back, walked * 0.4);
-    if (biome === 'forest' || biome === 'dusk') {
+    if (biome === 'forest' || biome === 'dusk' || biome === 'meadow' || biome === 'desert') {
       for (const f of flies) {
         const on = 0.5 + 0.5 * Math.sin(t / 500 + f.p);
         const x = Math.round(f.x + 4 * Math.sin(t / 1400 + f.p)), y = Math.round(f.y + 3 * Math.cos(t / 1100 + f.p));
