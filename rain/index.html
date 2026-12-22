@@ -84,6 +84,9 @@ p { margin: 0 0 14px; max-width: 66ch; }
 .btn:hover { transform: translateY(-2px); border-color: var(--gold); color: var(--text); }
 .btn.gold { background: var(--gold); color: #140e03; border-color: var(--gold); box-shadow: 0 6px 0 #9a7a36, 0 14px 30px rgba(232,190,98,.18); }
 .btn.small { padding: 8px 12px; font-size: 14px; }
+.btn.invite { font-family: var(--display); font-size: 24px; font-weight: 700; letter-spacing: .5px; padding: 20px 34px; border-radius: 14px; box-shadow: 0 8px 0 #9a7a36, 0 22px 44px rgba(232,190,98,.28); }
+.btn.invite:hover { transform: translateY(-3px); box-shadow: 0 11px 0 #9a7a36, 0 26px 50px rgba(232,190,98,.34); }
+@media (max-width: 700px) { .btn.invite { font-size: 21px; padding: 18px 26px; width: 100%; justify-content: center; } }
 
 /* ── hero ── */
 .hero { position: relative; min-height: 86vh; display: flex; align-items: center; overflow: hidden; padding: 72px 0 64px; }
@@ -268,7 +271,7 @@ footer p { margin: 0; max-width: 70ch; }
       <a href="#commands">Commands</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn gold small" href="#commands">Command finder</a>
+    <a class="btn gold small" href="https://discord.com/oauth2/authorize?client_id=1090193778008150077&amp;permissions=8&amp;scope=bot%20applications.commands" target="_blank" rel="noopener">Invite Rain</a>
   </div>
 </header>
 
@@ -282,7 +285,8 @@ footer p { margin: 0; max-width: 70ch; }
       <h1 class="rise d1">Rain<span>.</span></h1>
       <p class="lede rise d2">Music in voice, looking-for-group posts that reach other servers, voice rooms that make themselves, timers, events, a shared lore base, and a card game. One economy follows every player from server to server.</p>
       <div class="ctas rise d3">
-        <a class="btn gold" href="#more">See what Rain does</a>
+        <a class="btn gold invite" href="https://discord.com/oauth2/authorize?client_id=1090193778008150077&amp;permissions=8&amp;scope=bot%20applications.commands" target="_blank" rel="noopener">Invite Rain to your server</a>
+        <a class="btn" href="#more">See what Rain does</a>
         <a class="btn" href="#start">Start here</a>
         <a class="btn" href="#commands">Command finder</a>
       </div>
